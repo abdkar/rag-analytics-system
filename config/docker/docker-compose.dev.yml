@@ -1,0 +1,27 @@
+# Development overrides for docker-compose
+version: '3.8'
+
+services:
+  rag-analytics:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      target: development
+    environment:
+      - APP_ENV=development
+      - DEBUG=true
+      - LOG_LEVEL=DEBUG
+    volumes:
+      - .:/app  # Mount entire directory for live reloading
+      - /app/__pycache__  # Exclude cache
+    command: ["python3", "-m", "uvicorn", "standalone_enhanced_api:app", "--host", "0.0.0.0", "--port", "8000", "--reload"]
+    ports:
+      - "8000:8000"
+      - "4040:4040"
+    profiles:
+      - dev
+
+  # Enable Redis for development
+  redis:
+    profiles:
+      - dev

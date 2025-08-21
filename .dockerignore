@@ -1,0 +1,54 @@
+# .dockerignore
+# Ignore development files
+.git
+.gitignore
+*.md
+!README.md
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+
+# Ignore virtual environments
+.env
+.venv
+env/
+venv/
+
+# Ignore IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Ignore log files
+*.log
+logs/
+
+# Ignore test files
+tests/
+*_test.py
+test_*.py
+
+# Ignore documentation
+docs/
+!docs/README.md
+
+# Ignore old versions
+old_ver/
+
+# Ignore vector database (will be created at runtime)
+vector_db/
+
+# Ignore ngrok config
+.ngrok2/
+
+# Ignore temporary files
+*.tmp
+*.temp
+.DS_Store
+Thumbs.db

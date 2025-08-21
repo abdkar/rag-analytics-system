@@ -1,0 +1,21 @@
+product_id,product_name,category,price,stock_quantity,supplier,revenue,sales_volume,country,segment
+1,Laptop Pro X1,Electronics,1299.99,45,TechCorp,58499.55,45,USA,Premium
+2,Wireless Headphones,Electronics,199.99,120,AudioMax,23998.80,120,USA,Consumer
+3,Office Chair Deluxe,Furniture,349.99,78,ComfortSeating,27299.22,78,USA,Business
+4,Gaming Mouse,Electronics,79.99,200,GameGear,15998.00,200,USA,Gaming
+5,Standing Desk,Furniture,599.99,32,ErgoWork,19199.68,32,USA,Business
+6,Smartphone Galaxy,Electronics,899.99,85,MobileTech,76499.15,85,USA,Premium
+7,Coffee Maker Pro,Appliances,129.99,150,BrewMaster,19498.50,150,USA,Consumer
+8,Bluetooth Speaker,Electronics,59.99,180,SoundWave,10798.20,180,USA,Consumer
+9,Tablet Air,Electronics,499.99,67,TechCorp,33499.33,67,USA,Premium
+10,Desk Lamp LED,Furniture,89.99,95,LightCorp,8549.05,95,USA,Consumer
+11,Laptop Budget,Electronics,699.99,110,BudgetTech,76999.00,110,Canada,Consumer
+12,Wireless Keyboard,Electronics,149.99,140,TypeMaster,20998.60,140,Canada,Business
+13,Monitor 4K,Electronics,399.99,55,DisplayPro,21999.45,55,Canada,Premium
+14,Ergonomic Mouse,Electronics,49.99,220,ComfortTech,10997.80,220,Canada,Business
+15,Printer Laser,Electronics,299.99,40,PrintPro,11999.60,40,Canada,Business
+16,Webcam HD,Electronics,89.99,130,VideoTech,11698.70,130,UK,Consumer
+17,USB Hub,Electronics,29.99,300,ConnectCorp,8997.00,300,UK,Consumer
+18,Hard Drive External,Electronics,149.99,90,StorageTech,13499.10,90,UK,Business
+19,Router WiFi 6,Electronics,179.99,75,NetGear,13499.25,75,UK,Premium
+20,Power Bank,Electronics,39.99,250,ChargeTech,9997.50,250,UK,Consumer
